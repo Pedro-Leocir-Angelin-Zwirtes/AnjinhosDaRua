@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Associação Anjinhos de Rua — Adote um anjinho</title>
+  <meta name="description" content="Associação Anjinhos de Rua: resgate, cuidado e adoção responsável de cães e gatos. Conheça os anjinhos que esperam por um lar e saiba como ajudar.">
+  <meta name="theme-color" content="#F7822B">
+  <meta property="og:title" content="Associação Anjinhos de Rua">
+  <meta property="og:description" content="Todo anjinho merece um lar. Conheça os animais para adoção e saiba como ajudar.">
+  <meta property="og:image" content="assets/img/logo-circulo.svg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <script src="js/icons.js"></script>
+
+  <a class="pular" href="#adote">Pular para os anjinhos</a>
+
+  <!-- Cabeçalho ============================================================ -->
+  <header class="topo" id="topo">
+    <div class="container topo__linha">
+      <a class="marca" href="#inicio" aria-label="Associação Anjinhos de Rua — início">
+        <img class="marca__logo" src="assets/img/logo-marca-forte.svg" alt="" width="84" height="40">
+        <span class="marca__texto">Anjinhos <em>de Rua</em></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#adote">Adote</a>
+        <a href="#sobre">Quem somos</a>
+        <a href="#ajudar">Como ajudar</a>
+        <a href="#lar-temporario">Lar temporário</a>
+        <a href="#finais-felizes">Finais felizes</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="btn btn--laranja btn--sm menu__cta" href="#ajudar"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Quero ajudar</a>
+      </nav>
+      <button class="btn-icone topo__burger" id="btn-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero ================================================================ -->
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <span class="etiqueta etiqueta--escura"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg> Adote, não compre</span>
+          <h1>Todo anjinho merece <span class="sublinhado">um lar</span>.</h1>
+          <p class="hero__lead">Somos a <strong>Associação Anjinhos de Rua</strong>: resgatamos, cuidamos e encontramos famílias responsáveis para cães e gatos abandonados. Um deles pode estar esperando justamente por você.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--lg" href="#adote"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>Conhecer os anjinhos</a>
+            <a class="btn btn--lg btn--branco" href="#ajudar">Como ajudar</a>
+          </div>
+          <ul class="hero__numeros" id="hero-numeros" aria-label="Nossos números"></ul>
+        </div>
+        <div class="hero__arte">
+          <div class="hero__circulo" aria-hidden="true">
+            <img src="assets/img/logo-marca.svg" alt="" class="hero__logo">
+            <span class="hero__nome">Associação Anjinhos de Rua</span>
+          </div>
+          <div class="hero__destaque" id="hero-destaque"></div>
+          <div class="hero__adesivo hero__adesivo--b" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg> Adoção responsável</div>
+          <div class="hero__adesivo hero__adesivo--c" aria-hidden="true"><svg class="icon"><use href="#i-home-heart"/></svg> Lar temporário</div>
+        </div>
+      </div>
+      <svg class="onda" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c160 30 320 40 480 25S800 5 960 10s320 40 480 40v30H0Z" fill="var(--creme)"/></svg>
+    </section>
+
+    <!-- Adote ================================================================ -->
+    <section class="secao" id="adote">
+      <div class="container">
+        <div class="secao__cabeca">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg> Me adota!</span>
+          <h2>Anjinhos esperando por um lar</h2>
+          <p>Cada um tem uma história. Use os filtros para encontrar o companheiro ideal para sua rotina — e toque no card para conhecer melhor.</p>
+        </div>
+
+        <div class="filtros" id="filtros" role="search">
+          <div class="filtros__especie" role="radiogroup" aria-label="Espécie">
+            <label class="chip"><input type="radio" name="especie" value="" checked><span><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>Todos</span></label>
+            <label class="chip"><input type="radio" name="especie" value="cachorro"><span>Cães</span></label>
+            <label class="chip"><input type="radio" name="especie" value="gato"><span>Gatos</span></label>
+            <label class="chip chip--fav"><input type="checkbox" name="favoritos"><span><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Favoritos</span></label>
+          </div>
+          <div class="filtros__campos">
+            <label class="filtros__busca">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+              <span class="sr-only">Buscar pelo nome</span>
+              <input type="search" name="busca" placeholder="Buscar pelo nome…" autocomplete="off">
+            </label>
+            <label class="filtros__select"><span class="sr-only">Sexo</span>
+              <select name="sexo"><option value="">Sexo</option><option value="macho">Macho</option><option value="femea">Fêmea</option></select>
+            </label>
+            <label class="filtros__select"><span class="sr-only">Porte</span>
+              <select name="porte"><option value="">Porte</option><option value="pequeno">Pequeno</option><option value="medio">Médio</option><option value="grande">Grande</option></select>
+            </label>
+            <label class="filtros__select"><span class="sr-only">Idade</span>
+              <select name="faixa"><option value="">Idade</option><option value="filhote">Filhote</option><option value="adulto">Adulto</option><option value="idoso">Idoso</option></select>
+            </label>
+          </div>
+        </div>
+
+        <div class="resultado-info">
+          <p id="contagem" aria-live="polite"></p>
+          <button class="link-limpar" id="limpar-filtros" hidden>Limpar filtros</button>
+        </div>
+
+        <div class="grade-animais" id="grade-animais" aria-busy="true">
+          <div class="card-esqueleto"></div><div class="card-esqueleto"></div><div class="card-esqueleto"></div>
+        </div>
+
+        <div class="vazio" id="vazio" hidden>
+          <img src="assets/img/logo-marca.svg" alt="" width="140">
+          <h3>Nenhum anjinho encontrado</h3>
+          <p>Tente mudar os filtros — ou ajude de outra forma enquanto novos anjinhos chegam.</p>
+          <button class="btn btn--contorno" data-acao="limpar">Ver todos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona ======================================================== -->
+    <section class="secao secao--branca" id="como-adotar">
+      <div class="container">
+        <div class="secao__cabeca">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Adoção responsável</span>
+          <h2>Como funciona a adoção</h2>
+          <p>Nosso processo existe para garantir que cada anjinho vá para um lar seguro e definitivo.</p>
+        </div>
+        <ol class="passos">
+          <li class="passo">
+            <span class="passo__num">1</span>
+            <h3>Escolha seu anjinho</h3>
+            <p>Conheça os animais disponíveis e veja qual combina com a sua rotina, espaço e família.</p>
+          </li>
+          <li class="passo">
+            <span class="passo__num">2</span>
+            <h3>Preencha o interesse</h3>
+            <p>Clique em <strong>“Quero adotar”</strong> e responda algumas perguntas rápidas sobre você e sua casa.</p>
+          </li>
+          <li class="passo">
+            <span class="passo__num">3</span>
+            <h3>Conversa com a equipe</h3>
+            <p>Nossos voluntários entram em contato para tirar dúvidas e combinar a visita para conhecer o anjinho.</p>
+          </li>
+          <li class="passo">
+            <span class="passo__num">4</span>
+            <h3>Termo e muito amor</h3>
+            <p>Assinatura do termo de adoção responsável — e começa uma nova história, com acompanhamento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Quem somos =========================================================== -->
+    <section class="secao" id="sobre">
+      <div class="container sobre">
+        <div class="sobre__arte" aria-hidden="true">
+          <div class="sobre__logo"><img src="assets/img/logo-circulo.svg" alt=""></div>
+          <div class="sobre__balao">Juntos podemos fazer a diferença!</div>
+        </div>
+        <div class="sobre__texto">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg> Quem somos</span>
+          <h2>Uma rede de pessoas que não fecha os olhos</h2>
+          <p>A Associação Anjinhos de Rua nasceu da vontade de um grupo de voluntários de mudar a realidade dos animais abandonados. Resgatamos cães e gatos em situação de risco, garantimos atendimento veterinário, castração e vacinas, e buscamos para cada um deles um lar responsável.</p>
+          <p>Também promovemos ações de conscientização, eventos solidários e campanhas de castração — porque o abandono só diminui quando a comunidade inteira se envolve.</p>
+          <ul class="valores">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg> Resgate e reabilitação</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg> Castração e vacinação</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg> Adoção responsável</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg> Conscientização</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto ============================================================ -->
+    <section class="manifesto">
+      <div class="container manifesto__grade">
+        <div>
+          <span class="etiqueta etiqueta--escura">Vamos mudar a pergunta?</span>
+          <p class="manifesto__antes">Em vez de dizer <s>“Quem pode ajudar?”</s>, <s>“Quem vai ajudar?”</s>, <s>“Quem pode resgatar?”</s></p>
+          <p class="manifesto__depois">Vamos começar a dizer: <strong>“Me ajude a resgatar.”</strong> <strong>“Me ajude a ajudar.”</strong></p>
+        </div>
+        <blockquote class="manifesto__citacao">
+          <svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>
+          <p>Porque enquanto ficamos esperando que alguém faça, os animais continuam sofrendo, abandonados, invisíveis. É muito fácil transferir a responsabilidade para o outro. Difícil é assumir que <strong>nós também podemos fazer algo.</strong></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Como ajudar ========================================================== -->
+    <section class="secao" id="ajudar">
+      <div class="container">
+        <div class="secao__cabeca">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> Ações</span>
+          <h2>Como você pode ajudar</h2>
+          <p>Nem todo mundo pode adotar — mas todo mundo pode fazer alguma coisa. Escolha a sua forma de ser um anjo.</p>
+        </div>
+
+        <div class="ajudar">
+          <article class="ajuda-card ajuda-card--pix" id="doar">
+            <div class="ajuda-card__icone"><svg class="icon" aria-hidden="true"><use href="#i-coins"/></svg></div>
+            <h3>Doe via Pix</h3>
+            <p>Qualquer valor ajuda — e vira cuidado de verdade:</p>
+            <ul class="pix__usos">
+              <li>Ração</li><li>Vacinas</li><li>Castrações</li><li>Medicamentos</li><li>Exames</li><li>Resgates</li>
+            </ul>
+            <div class="pix">
+              <div class="pix__qr" id="pix-qr" hidden></div>
+              <div class="pix__dados">
+                <span class="pix__tipo" id="pix-tipo">Chave CNPJ</span>
+                <code class="pix__chave" id="pix-chave">—</code>
+                <span class="pix__favorecido" id="pix-favorecido"></span>
+              </div>
+              <div class="pix__botoes">
+                <button class="btn btn--sm" id="copiar-copia-cola" hidden><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Pix Copia e Cola</button>
+                <button class="btn btn--sm btn--laranja" id="copiar-pix"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar chave</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="ajuda-card ajuda-card--clube">
+            <span class="selo selo--escuro">Novidade</span>
+            <div class="ajuda-card__icone"><svg class="icon" aria-hidden="true"><use href="#i-crown"/></svg></div>
+            <h3>Clube dos Anjinhos</h3>
+            <p>Uma nova forma de ajudar <strong>todos os meses</strong>. Com um pequeno valor mensal, podemos fazer muito mais por eles — e planejar resgates com segurança.</p>
+            <button class="btn btn--sm" data-form="clube">Quero fazer parte</button>
+          </article>
+
+          <article class="ajuda-card">
+            <div class="ajuda-card__icone"><svg class="icon" aria-hidden="true"><use href="#i-home-heart"/></svg></div>
+            <h3>Seja lar temporário</h3>
+            <p>Abra sua casa por um tempo para um anjinho em recuperação ou à espera de adoção.</p>
+            <a class="link-seta" href="#lar-temporario">Entenda como funciona <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          </article>
+
+          <article class="ajuda-card">
+            <div class="ajuda-card__icone"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <h3>Seja voluntário</h3>
+            <p>Feiras de adoção, transporte, fotos, redes sociais, eventos… sempre tem um jeito de somar.</p>
+            <button class="link-seta" data-form="voluntario">Quero ser voluntário <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </article>
+
+          <article class="ajuda-card">
+            <div class="ajuda-card__icone"><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg></div>
+            <h3>Doe ração e itens</h3>
+            <p>Ração, areia, cobertores, medicamentos e produtos de limpeza são sempre bem-vindos.</p>
+            <a class="link-seta" data-contato-link href="#contato">Combinar uma entrega <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lar temporário ======================================================= -->
+    <section class="lar" id="lar-temporario">
+      <div class="container lar__grade">
+        <div class="lar__texto">
+          <span class="etiqueta etiqueta--escura"><svg class="icon" aria-hidden="true"><use href="#i-home-heart"/></svg> Lar temporário</span>
+          <h2>Você sabe o que é dar lar temporário?</h2>
+          <p>É acolher um anjinho na sua casa <strong>por um período</strong>, enquanto ele se recupera ou aguarda a família definitiva. Cada lar temporário libera espaço para um novo resgate — é literalmente salvar uma vida a mais.</p>
+          <ul class="lar__lista">
+            <li><span>1</span><div><strong>Você oferece</strong> abrigo, carinho e segurança.</div></li>
+            <li><span>2</span><div><strong>A associação orienta</strong> e acompanha durante todo o período.</div></li>
+            <li><span>3</span><div><strong>Quando ele é adotado</strong>, você ajuda a entregar um animal mais confiante e feliz.</div></li>
+          </ul>
+          <button class="btn btn--lg" data-form="lar_temporario"><svg class="icon" aria-hidden="true"><use href="#i-home-heart"/></svg>Quero ser lar temporário</button>
+        </div>
+        <div class="lar__arte" aria-hidden="true">
+          <div class="lar__casa">
+            <svg viewBox="0 0 24 24" class="icon"><use href="#i-home"/></svg>
+          </div>
+          <div class="lar__pata lar__pata--1"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg></div>
+          <div class="lar__pata lar__pata--2"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg></div>
+          <div class="lar__pata lar__pata--3"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finais felizes ======================================================= -->
+    <section class="secao" id="finais-felizes">
+      <div class="container">
+        <div class="secao__cabeca">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> Finais felizes</span>
+          <h2>Eles encontraram um lar</h2>
+          <p>Nada nos dá mais energia do que ver um anjinho começando uma vida nova. Obrigado a cada família!</p>
+        </div>
+        <div class="felizes" id="felizes"></div>
+      </div>
+    </section>
+
+    <!-- Dúvidas ============================================================== -->
+    <section class="secao secao--branca" id="duvidas">
+      <div class="container duvidas">
+        <div class="secao__cabeca secao__cabeca--esq">
+          <span class="etiqueta"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg> Dúvidas frequentes</span>
+          <h2>Antes de adotar</h2>
+          <p>Ficou alguma dúvida? Fale com a gente pelo Instagram ou WhatsApp.</p>
+          <div class="duvidas__acoes" data-contatos></div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>A adoção tem custo?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>A adoção é um ato de amor. Pode haver uma contribuição voluntária para ajudar nos custos do próximo resgate — a equipe explica tudo na conversa.</p>
+          </details>
+          <details>
+            <summary>Os animais já vão castrados e vacinados?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>Sempre que a idade e a saúde permitem, sim. A ficha de cada anjinho mostra se ele é castrado, vacinado e vermifugado. Filhotes saem com termo de compromisso de castração.</p>
+          </details>
+          <details>
+            <summary>Quem pode adotar?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>Maiores de 18 anos, com documento, que estejam dispostos a assinar o termo de adoção responsável e a garantir um ambiente seguro (com telas ou muros adequados, conforme o caso).</p>
+          </details>
+          <details>
+            <summary>Moro em apartamento. Posso adotar?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>Pode! Muitos anjinhos se adaptam muito bem a apartamentos. Para gatos, as janelas e sacadas precisam estar teladas.</p>
+          </details>
+          <details>
+            <summary>E se não der certo?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>Fale com a gente antes de qualquer decisão. Ajudamos na adaptação e, se realmente necessário, o animal deve retornar à associação — nunca ser repassado ou abandonado.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram CTA ======================================================== -->
+    <section class="insta" id="contato">
+      <div class="container insta__caixa">
+        <div class="insta__logo"><img src="assets/img/logo-marca-forte.svg" alt="" width="90"></div>
+        <div class="insta__texto">
+          <h2>Acompanhe o dia a dia dos anjinhos</h2>
+          <p>Resgates, eventos, ações e muitos finais felizes. Siga <strong data-instagram-user>@associacaoanjinhosderua</strong>.</p>
+        </div>
+        <div class="insta__acoes" data-contatos></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé =============================================================== -->
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <div class="rodape__marca">
+        <img src="assets/img/logo-marca-forte-branca.svg" alt="" width="150">
+        <p><strong>Associação Anjinhos de Rua</strong><br><span id="rodape-cnpj"></span></p>
+        <p class="rodape__cidade" id="rodape-cidade" hidden></p>
+      </div>
+      <nav class="rodape__links" aria-label="Rodapé">
+        <h3>Navegue</h3>
+        <a href="#adote">Adote um anjinho</a>
+        <a href="#ajudar">Como ajudar</a>
+        <a href="#lar-temporario">Lar temporário</a>
+        <a href="#finais-felizes">Finais felizes</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="rodape__links">
+        <h3>Fale com a gente</h3>
+        <div class="rodape__contatos" id="rodape-contatos"></div>
+      </div>
+    </div>
+    <div class="container rodape__base">
+      <p>© <span id="ano"></span> Associação Anjinhos de Rua. Feito com amor pelos animais.</p>
+      <a href="admin.html" class="rodape__admin"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Área da associação</a>
+    </div>
+  </footer>
+
+  <a class="whats-flutuante" id="whats-flutuante" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <!-- Modal: detalhes do animal ============================================= -->
+  <dialog class="modal" id="modal-animal" aria-labelledby="ma-nome">
+    <button class="modal__fechar" data-fechar aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="modal__corpo" id="modal-animal-corpo"></div>
+  </dialog>
+
+  <!-- Modal: formulário de interesse ======================================== -->
+  <dialog class="modal modal--estreito" id="modal-form" aria-labelledby="mf-titulo">
+    <button class="modal__fechar" data-fechar aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="modal__corpo">
+      <form class="form-interesse" id="form-interesse" novalidate>
+        <div class="form-interesse__topo">
+          <div class="form-interesse__foto" id="mf-foto"></div>
+          <div>
+            <p class="form-interesse__sup" id="mf-sup">Formulário de interesse</p>
+            <h2 id="mf-titulo">Quero adotar</h2>
+          </div>
+        </div>
+        <input type="hidden" name="tipo" value="adocao">
+        <input type="hidden" name="animalId" value="">
+
+        <div class="grade-campos">
+          <div class="campo largo">
+            <label for="f-nome">Seu nome completo *</label>
+            <input id="f-nome" name="nome" type="text" required autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="f-tel">WhatsApp *</label>
+            <input id="f-tel" name="telefone" type="tel" required inputmode="tel" placeholder="(00) 00000-0000" autocomplete="tel">
+          </div>
+          <div class="campo">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email">
+          </div>
+          <div class="campo largo">
+            <label for="f-cidade">Cidade / bairro *</label>
+            <input id="f-cidade" name="cidade" type="text" required autocomplete="address-level2">
+          </div>
+
+          <div class="campo largo" data-tipos="adocao lar_temporario">
+            <span class="rotulo">Você mora em</span>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="moradia" value="casa" checked><span>Casa</span></label>
+              <label class="opcao"><input type="radio" name="moradia" value="apartamento"><span>Apartamento</span></label>
+              <label class="opcao"><input type="radio" name="moradia" value="chacara"><span>Sítio/chácara</span></label>
+            </div>
+          </div>
+          <div class="campo largo" data-tipos="adocao lar_temporario">
+            <span class="rotulo">A casa é telada / murada?</span>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="telado" value="sim" checked><span>Sim</span></label>
+              <label class="opcao"><input type="radio" name="telado" value="parcial"><span>Em parte</span></label>
+              <label class="opcao"><input type="radio" name="telado" value="nao"><span>Não</span></label>
+            </div>
+          </div>
+          <div class="campo largo" data-tipos="adocao lar_temporario">
+            <label for="f-outros">Tem outros animais? Quais?</label>
+            <input id="f-outros" name="outrosAnimais" type="text" placeholder="Ex.: uma gata castrada de 3 anos">
+          </div>
+          <div class="campo largo" data-tipos="voluntario">
+            <span class="rotulo">Como gostaria de ajudar?</span>
+            <div class="opcoes">
+              <label class="opcao"><input type="checkbox" name="areas" value="Eventos e feiras"><span>Eventos e feiras</span></label>
+              <label class="opcao"><input type="checkbox" name="areas" value="Transporte"><span>Transporte</span></label>
+              <label class="opcao"><input type="checkbox" name="areas" value="Fotos e redes sociais"><span>Fotos e redes</span></label>
+              <label class="opcao"><input type="checkbox" name="areas" value="Cuidados com os animais"><span>Cuidados</span></label>
+              <label class="opcao"><input type="checkbox" name="areas" value="Arrecadação"><span>Arrecadação</span></label>
+            </div>
+          </div>
+          <div class="campo largo">
+            <label for="f-msg" id="f-msg-rotulo">Conte um pouco sobre você e sua rotina</label>
+            <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+          </div>
+          <label class="confirmacao largo" data-tipos="adocao">
+            <input type="checkbox" name="todosConcordam" value="1" required>
+            <span>Todos que moram comigo concordam com a adoção e sei que adotar é um compromisso para a vida toda. *</span>
+          </label>
+        </div>
+
+        <p class="form-interesse__erro" id="mf-erro" role="alert" hidden></p>
+        <button class="btn btn--laranja btn--lg btn--bloco" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span id="mf-botao">Enviar interesse</span></button>
+        <p class="form-interesse__nota">Seus dados são usados apenas pela associação para entrar em contato com você.</p>
+      </form>
+
+      <div class="form-sucesso" id="form-sucesso" hidden>
+        <div class="form-sucesso__icone"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></div>
+        <h2>Recebemos seu contato!</h2>
+        <p id="fs-texto">Nossa equipe vai falar com você em breve. Obrigado por querer fazer parte dessa história.</p>
+        <div class="form-sucesso__acoes">
+          <a class="btn btn--whats" id="fs-whats" target="_blank" rel="noopener" hidden><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Avisar no WhatsApp também</a>
+          <button class="btn btn--contorno" data-fechar>Fechar</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/utils.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/pix.js"></script>
+  <script src="js/componentes.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

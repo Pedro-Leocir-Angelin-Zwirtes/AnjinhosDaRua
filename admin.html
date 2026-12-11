@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel — Associação Anjinhos de Rua</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1E1915">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+  <script src="js/icons.js"></script>
+
+  <!-- Login ================================================================ -->
+  <section class="login" id="tela-login" hidden>
+    <div class="login__caixa">
+      <img class="login__logo" src="assets/img/logo-circulo.svg" alt="Associação Anjinhos de Rua" width="120" height="120">
+      <h1>Área da associação</h1>
+      <p>Entre para cadastrar anjinhos, acompanhar pedidos de adoção e atualizar as informações do site.</p>
+      <form id="form-login" class="login__form">
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input id="senha" type="password" autocomplete="current-password" required>
+        </div>
+        <p class="login__erro" id="login-erro" role="alert" hidden>Senha incorreta. Tente novamente.</p>
+        <button class="btn btn--laranja btn--lg btn--bloco" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Entrar</button>
+      </form>
+      <p class="login__dica" id="login-dica">Primeiro acesso? A senha padrão é <code>anjinhos</code> — troque em Configurações.</p>
+      <a class="login__voltar" href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>Voltar ao site</a>
+    </div>
+  </section>
+
+  <!-- Painel =============================================================== -->
+  <div class="painel" id="painel" hidden>
+    <aside class="lateral">
+      <a class="lateral__marca" href="#/painel">
+        <img src="assets/img/logo-marca-forte-branca.svg" alt="" width="70">
+        <span>Anjinhos de Rua<small>Painel da associação</small></span>
+      </a>
+      <nav class="lateral__nav" aria-label="Painel">
+        <a href="#/painel" data-rota="painel"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span>Início</span></a>
+        <a href="#/anjinhos" data-rota="anjinhos"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg><span>Anjinhos</span></a>
+        <a href="#/pedidos" data-rota="pedidos"><svg class="icon" aria-hidden="true"><use href="#i-inbox"/></svg><span>Pedidos</span><b class="contador" id="contador-pedidos" hidden></b></a>
+        <a href="#/config" data-rota="config"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Ajustes</span></a>
+      </nav>
+      <div class="lateral__rodape">
+        <a href="index.html" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Ver o site</a>
+        <button type="button" id="btn-sair"><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>Sair</button>
+      </div>
+    </aside>
+
+    <header class="barra-mobile">
+      <a class="barra-mobile__marca" href="#/painel"><img src="assets/img/logo-marca-forte-branca.svg" alt="" width="54"><span>Painel</span></a>
+      <div class="barra-mobile__acoes">
+        <a class="btn-icone" href="index.html" target="_blank" rel="noopener" aria-label="Ver o site"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <button class="btn-icone" type="button" id="btn-sair-mobile" aria-label="Sair"><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg></button>
+      </div>
+    </header>
+
+    <main class="conteudo" id="conteudo" tabindex="-1"></main>
+  </div>
+
+  <!-- Diálogo de confirmação ============================================== -->
+  <dialog class="modal modal--estreito modal--confirmar" id="modal-confirmar" aria-labelledby="conf-titulo">
+    <div class="confirmar">
+      <div class="confirmar__icone" id="conf-icone"></div>
+      <h2 id="conf-titulo"></h2>
+      <p id="conf-texto"></p>
+      <div class="confirmar__acoes">
+        <button class="btn btn--fantasma" type="button" data-resposta="nao">Cancelar</button>
+        <button class="btn" type="button" data-resposta="sim" id="conf-ok">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/utils.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/pix.js"></script>
+  <script src="js/componentes.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
